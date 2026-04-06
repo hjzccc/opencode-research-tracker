@@ -1,0 +1,35 @@
+{
+  "name": "opencode-research-tracker",
+  "version": "0.1.0",
+  "description": "OpenCode plugin that tracks research progress via JSONL state files and provides a research_log tool for agents",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "bun build src/index.ts --outdir dist --target bun --format esm && tsc --emitDeclarationOnly",
+    "prepublishOnly": "bun run build",
+    "typecheck": "tsc --noEmit",
+    "dev": "bun build src/index.ts --outdir dist --target bun --format esm --watch"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hjzccc/opencode-research-tracker.git"
+  },
+  "keywords": [
+    "opencode",
+    "plugin",
+    "research",
+    "tracker"
+  ],
+  "dependencies": {
+    "@opencode-ai/plugin": "^1.2.27"
+  },
+  "devDependencies": {
+    "bun-types": "latest",
+    "typescript": "^5.8.0"
+  }
+}
